@@ -1,2 +1,11 @@
-# ai-summary-app
-Streamlitを用いた文章要約Webアプリ（学習用）
+# 文章要約Webアプリ
+
+## 概要
+PythonとStreamlitを用いて作成した、文章入力に応じて結果を表示する簡易的なWebアプリです。
+
+## 使用技術
+- Python
+- Streamlit
+
+## 作成背景
+Webアプリケーションの基本構造を理解することを目的に、個人学習として作成しました。
